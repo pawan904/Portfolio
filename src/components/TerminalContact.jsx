@@ -25,46 +25,46 @@ export function TerminalContact({ contact, resumeHref }) {
       },
       contact: {
         entries: [
-          { label: "Email", value: contact.email, href: `mailto:${contact.email}` },
-          { label: "Phone", value: contact.phone, href: `tel:${contact.phone}` },
-          { label: "LinkedIn", value: contact.linkedin, href: contact.linkedin },
-          { label: "GitHub", value: contact.github, href: contact.github },
+          { label: "EMAIL", value: contact.email, href: `mailto:${contact.email}`, actionText: "Send Email ->" },
+          { label: "PHONE", value: contact.phone, href: `tel:${contact.phone}`, actionText: "Call Phone ->" },
+          { label: "LINKEDIN", value: contact.linkedin, href: contact.linkedin, actionText: "Open LinkedIn ->" },
+          { label: "GITHUB", value: contact.github, href: contact.github, actionText: "Open GitHub ->" },
         ],
       },
       email: {
-        entries: [{ label: "Email", value: contact.email, href: `mailto:${contact.email}` }],
+        entries: [{ label: "EMAIL", value: contact.email, href: `mailto:${contact.email}`, actionText: "Send Email ->" }],
       },
       phone: {
-        entries: [{ label: "Phone", value: contact.phone, href: `tel:${contact.phone}` }],
+        entries: [{ label: "PHONE", value: contact.phone, href: `tel:${contact.phone}`, actionText: "Call Phone ->" }],
       },
       resume: {
         link: { label: "Open Resume", href: resumeHref },
       },
       github: {
-        entries: [{ label: "GitHub", value: contact.github, href: contact.github }],
+        entries: [{ label: "GITHUB", value: contact.github, href: contact.github, actionText: "Open GitHub ->" }],
         link: { label: "Open GitHub", href: contact.github },
       },
       linkedin: {
-        entries: [{ label: "LinkedIn", value: contact.linkedin, href: contact.linkedin }],
+        entries: [{ label: "LINKEDIN", value: contact.linkedin, href: contact.linkedin, actionText: "Open LinkedIn ->" }],
         link: { label: "Open LinkedIn", href: contact.linkedin },
       },
       leetcode: {
-        entries: [{ label: "LeetCode", value: contact.leetcode, href: contact.leetcode }],
+        entries: [{ label: "LEETCODE", value: contact.leetcode, href: contact.leetcode, actionText: "Open LeetCode ->" }],
         link: { label: "Open LeetCode", href: contact.leetcode },
       },
       gfg: {
-        entries: [{ label: "GeeksforGeeks", value: contact.gfg, href: contact.gfg }],
+        entries: [{ label: "GEEKSFORGEEKS", value: contact.gfg, href: contact.gfg, actionText: "Open GeeksforGeeks ->" }],
         link: { label: "Open GeeksforGeeks", href: contact.gfg },
       },
       "coding profiles": {
         entries: [
-          { label: "GitHub", value: contact.github, href: contact.github },
-          { label: "LeetCode", value: contact.leetcode, href: contact.leetcode },
-          { label: "GeeksforGeeks", value: contact.gfg, href: contact.gfg },
-          { label: "Code360", value: contact.code360, href: contact.code360 },
-          { label: "Codolio", value: contact.codolio, href: contact.codolio },
-          { label: "HackerRank", value: contact.hackerrank, href: contact.hackerrank },
-          { label: "CodeChef", value: contact.codechef, href: contact.codechef },
+          { label: "GITHUB", value: contact.github, href: contact.github, actionText: "Open GitHub ->" },
+          { label: "LEETCODE", value: contact.leetcode, href: contact.leetcode, actionText: "Open LeetCode ->" },
+          { label: "GEEKSFORGEEKS", value: contact.gfg, href: contact.gfg, actionText: "Open GeeksforGeeks ->" },
+          { label: "CODE360", value: contact.code360, href: contact.code360, actionText: "Open Code360 ->" },
+          { label: "CODOLIO", value: contact.codolio, href: contact.codolio, actionText: "Open Codolio ->" },
+          { label: "HACKERRANK", value: contact.hackerrank, href: contact.hackerrank, actionText: "Open HackerRank ->" },
+          { label: "CODECHEF", value: contact.codechef, href: contact.codechef, actionText: "Open CodeChef ->" },
         ],
       },
     }),
@@ -136,7 +136,7 @@ export function TerminalContact({ contact, resumeHref }) {
         <span className="terminal-dot bg-[#7A0C0C]" />
         <span className="terminal-dot bg-[#d97706]" />
         <span className="terminal-dot bg-[#15803d]" />
-        <p className="terminal-title">ajeet@portfolio:~ contact-terminal</p>
+        <p className="terminal-title">pawan@portfolio:~ contact-terminal</p>
       </div>
 
       <div className="terminal-body">
@@ -172,18 +172,20 @@ export function TerminalContact({ contact, resumeHref }) {
               ))}
               {entry.output.entries
                 ? entry.output.entries.map((entryItem) => (
-                    <p key={`${entryItem.label}-${entryItem.value}`} className="terminal-line">
-                      {entryItem.label}:{" "}
-                      <a
-                        href={entryItem.href}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="terminal-inline-link"
-                      >
-                        {entryItem.value}
-                      </a>
-                    </p>
-                  ))
+                  <div key={`${entryItem.label}-${entryItem.value}`} className="flex items-center gap-2 -mt-1">
+                    <span className="w-24 text-[11px] font-bold uppercase tracking-[0.15em] text-[#EAEAEA]">
+                      {entryItem.label}
+                    </span>
+                    <a
+                      href={entryItem.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="terminal-command-chip inline-block decoration-transparent hover:decoration-transparent"
+                    >
+                      {entryItem.actionText ?? entryItem.value}
+                    </a>
+                  </div>
+                ))
                 : null}
               {entry.output.commandList ? (
                 <div className="terminal-command-list">
@@ -214,7 +216,7 @@ export function TerminalContact({ contact, resumeHref }) {
         </div>
 
         <form onSubmit={handleSubmit} className="terminal-prompt">
-          <span className="terminal-prefix">ajeet@portfolio:~$</span>
+          <span className="terminal-prefix">pawan@portfolio:~$</span>
           <input
             ref={inputRef}
             value={input}

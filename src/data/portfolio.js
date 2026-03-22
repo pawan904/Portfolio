@@ -13,7 +13,7 @@ import {
 export const navItems = [
   { id: "home", label: "Home", icon: Home },
   { id: "about", label: "About", icon: UserRound },
-  { id: "experience", label: "Experience", icon: Briefcase },
+  { id: "training", label: "Training", icon: Briefcase },
   { id: "projects", label: "Projects", icon: FolderKanban },
   { id: "skills", label: "Skills", icon: Wrench },
   { id: "certificates", label: "Certificates", icon: ScrollText },
@@ -23,12 +23,12 @@ export const navItems = [
 
 export const portfolio = {
   hero: {
-    name: "Ajeet Yadav",
+    name: "Pawan Kumar",
     title: "Full Stack Developer (MERN)",
     tagline: "Building scalable web experiences.",
     subtext:
       "Focused on scalable MERN applications, strong problem solving, and product experiences that stay fast, secure, and reliable across devices.",
-    resumeHref: "/Ajeet.pdf",
+    resumeHref: "/Pawan.pdf",
   },
   about: {
     intro:
@@ -39,20 +39,20 @@ export const portfolio = {
     profiles: [
       {
         title: "GitHub",
-        handle: "@Ajajeet93",
-        href: "https://github.com/Ajajeet93",
+        handle: "@pawan904",
+        href: "https://github.com/pawan904",
         note: "Projects and code",
       },
       {
         title: "LeetCode",
-        handle: "1790+ rating",
-        href: "https://leetcode.com/u/Ajeet930/",
+        handle: "1430+ rating",
+        href: "https://leetcode.com/u/pa-one45/",
         note: "Contest profile",
       },
       {
         title: "Problem Solved",
-        handle: "600+ solved",
-        href: "https://leetcode.com/u/Ajeet930/",
+        handle: "270+ solved",
+        href: "https://leetcode.com/u/pa-one45/",
         note: "Across platforms",
       },
     ],
@@ -61,43 +61,40 @@ export const portfolio = {
     {
       title: "Bachelor of Technology in Computer Science and Engineering",
       meta: "Lovely Professional University, Phagwara, Punjab",
-      detail: "CGPA 8.38 | Aug 2023 - Present",
+      detail: "CGPA 7.55 | Aug 2023 - Present",
     },
     {
       title: "Intermediate",
       meta: "Gorakhpur Public School, Gorakhpur, Uttar Pradesh",
-      detail: "Percentage 80.4% | Apr 2021 - Jun 2022",
+      detail: "Percentage 74.2% | Apr 2021 - Jun 2022",
     },
     {
       title: "Matriculation",
       meta: "Gorakhpur Public School, Gorakhpur, Uttar Pradesh",
-      detail: "Percentage 88% | Apr 2019 - Mar 2020",
+      detail: "Percentage 83.4% | Apr 2019 - Mar 2020",
     },
   ],
   projects: [
     {
-      name: "Full-Stack E-commerce & Subscription Platform",
-      stack: ["MERN", "Redux", "Tailwind CSS", "Google OAuth"],
+      name: "Cohort – Virtual Study Room Platform",
+      stack: ["MERN stack", "Tailwind CSS", "WebRTC", "Socket.io", "JWT", "Google OAuth"],
       description:
-        "Scalable e-commerce platform with client and admin portals, subscriptions, wallet flows, and secure role-based access.",
-      github: "https://github.com/Ajajeet93/QuickKart",
-      live: "https://quick-kart-beige.vercel.app/",
+        "A full-stack e-learning platform with virtual study rooms supporting real-time collaboration using WebRTC and Socket.io.",
+      github: "https://github.com/pawan904/Cohort",
     },
     {
       name: "Plagiarism Detection System",
       stack: ["React 19", "Vite", "JavaScript", "Web Workers", "Tailwind CSS"],
       description:
         "Browser-based plagiarism checker using Rabin-Karp, Winnowing, Web Workers, and Chart.js for responsive large-document analysis.",
-      github: "https://github.com/Ajajeet93/Plagrism_detection",
-      live: "https://example.com/",
+      github: "https://github.com/pawan904/Plagiarism-Detection-System",
     },
     {
       name: "Hotel Management System",
       stack: ["HTML", "Tailwind CSS", "JavaScript", "PHP", "MySQL"],
       description:
         "A hotel booking and management platform built for reservations, room availability, customer records, and billing through an admin dashboard.",
-      github: "https://github.com/Ajajeet93/TheRoyalStayNew",
-      live: "https://example.com/",
+      github: "https://github.com/pawan904/Hotal_Management_System",
     },
   ],
   skills: [
@@ -123,34 +120,46 @@ export const portfolio = {
     },
     {
       title: "Soft Skills",
-      items: ["Quick Learner", "Problem-Solving", "Team Collaboration"],
+      items: ["Quick Learner", "Problem-Solving", "Teamwork"],
     },
   ],
   highlights: [
-    "IBM: Developing Back-End Applications with Node.js and Express",
-    "Meta: React (Basic & Advanced)",
-    "Meta: Programming with JavaScript",
-    "CipherSchools: Data Structures and Algorithms Using C++",
-  ],
-  experience: [
     {
-      title: "Deloitte | Technology Job Simulation (Forage)",
-      meta: "Virtual Internship | August 2025",
+      title: "IBM: Developing Back-End Applications with Node.js and Express",
+      link: "https://www.coursera.org/account/accomplishments/verify/KBVI7G8CASQE"
+    },
+    {
+      title: "Meta: React (Advanced)",
+      link: "https://www.coursera.org/account/accomplishments/verify/DFPFEXH85YQ9"
+    },
+    {
+      title: "Meta: Programming with JavaScript",
+      link: "https://www.coursera.org/account/accomplishments/verify/KBVI7G8CASQE"
+    },
+    {
+      title: "Codio: C++: Data Structures and Algorithms",
+      link: "https://www.coursera.org/account/accomplishments/verify/XTO6TKK4OOOC"
+    }
+  ],
+  Training: [
+    {
+      title: "Mastering C++: From OOP to Dynamic Programming ",
+      meta: "10 June 2025 - 16 July 2025",
       detail:
-        "Completed Deloitte's Technology Job Simulation program with practical tasks focused on coding and development, applying problem-solving and technical implementation skills in simulated real-world scenarios while building familiarity with professional software development workflows.",
+        "Completed C++ training covering OOP, data structures, and dynamic programming, with hands-on projects and optimization techniques. Strengthened skills in problem-solving, debugging, and advanced concepts like STL, templates, and file handling.",
     },
   ],
   contact: {
-    email: "ajeetyadav16022004@gmail.com",
-    linkedin: "https://www.linkedin.com/in/ajeet930",
-    github: "https://github.com/Ajajeet93",
-    phone: "+91-9305615328",
-    leetcode: "https://leetcode.com/u/Ajeet930/",
-    gfg: "https://www.geeksforgeeks.org/profile/ajeet930",
-    code360: "https://www.naukri.com/code360/profile/ajajeet",
-    codolio: "https://codolio.com/profile/ajajeet93",
-    hackerrank: "https://www.hackerrank.com/profile/ajajeet93",
-    codechef: "https://www.codechef.com/users/ajajeet93",
+    email: "pk8484584@gmail.com",
+    linkedin: "https://www.linkedin.com/in/pawan904",
+    github: "https://github.com/pawan904",
+    phone: "+91-7355766183",
+    leetcode: "https://leetcode.com/u/pa-one45/",
+    gfg: "https://www.geeksforgeeks.org/profile/pawan04kumar",
+    code360: "https://www.naukri.com/code360/profile/dyfidjfh",
+    codolio: "https://codolio.com/profile/Pawan45",
+    hackerrank: "https://www.hackerrank.com/profile/PA_ONE45",
+    codechef: "https://www.codechef.com/users/pa_one45",
   },
   footer: {
     line: "Strong MERN projects. Clear engineering focus.",

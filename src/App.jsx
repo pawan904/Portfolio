@@ -91,7 +91,7 @@ export default function App() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65 }}
             >
-              <h1 className="mt-6 font-display text-6xl font-semibold leading-[0.9] tracking-[0.06em] md:text-8xl lg:text-[7rem]">
+              <h1 className="mt-6 font-display text-6xl font-semibold leading-[0.9] tracking-[0.06em] md:text-8xl lg:text-[7rem] whitespace-nowrap">
                 {portfolio.hero.name}
               </h1>
               <p className="mt-5 text-xl text-[#EAEAEA]/82 md:text-2xl">
@@ -112,6 +112,7 @@ export default function App() {
                 </a>
                 <a
                   href={portfolio.hero.resumeHref}
+                  download="Pawan_Resume.pdf"
                   target="_blank"
                   rel="noreferrer"
                   className="rounded-full border border-white/10 bg-white/5 px-6 py-3 text-sm font-medium text-[#EAEAEA]/86 transition hover:border-white/20 hover:bg-white/8"
@@ -188,10 +189,10 @@ export default function App() {
           </div>
         </section>
 
-        <section id="experience" className="section-shell pt-10">
-          <SectionHeading title="Experience" />
+        <section id="training" className="section-shell pt-10">
+          <SectionHeading title="Training" />
           <div className="mt-12 grid gap-6">
-            {portfolio.experience.map((item, index) => (
+            {portfolio.Training.map((item, index) => (
               <TimelineItem key={`${item.title}-${item.meta}`} item={item} index={index} />
             ))}
           </div>
